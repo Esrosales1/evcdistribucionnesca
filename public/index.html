@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EVC Distribuciones · Cuajo BIXA e insumos para quesos</title>
+<meta name="description" content="Distribuidor de Cuajo BIXA en Venezuela: cuajo líquido y en polvo, quimosina, fermentos lácticos y colorante de onoto. Ficha técnica, asesoría de dosis y envíos a toda Venezuela.">
+<meta name="theme-color" content="#048F40">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EVC Distribuciones · Lo que le pones a tu leche se nota en tu queso">
+<meta property="og:description" content="Cuajo BIXA, quimosina, fermentos lácticos y colorante de onoto en un solo pedido, con envíos a toda Venezuela.">
+<meta property="og:image" content="og-logo.png">
+<meta property="og:locale" content="es_VE">
+<link rel="icon" type="image/webp" href="img/logo-evc.webp?v=20261127b">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!--
+  Web EVC Distribuciones C.A. · v2.0 · 2026-11-27
+  Registro de cambios:
+    v2.0 (2026-11-27) Logo y colores verdes de EVC. Catálogo y dosis según el «Catálogo BIXA Venezuela 2026»
+                      de Corporación Cubix, C.A. (fabricante): cuajo líquido rojo/verde/azul, cuajo en polvo,
+                      quimosina PROTECOM Q, fermentos Lyobac-D y colorante de onoto, con fotos del catálogo.
+                      Calculadora con los 7 coagulantes. Los demás insumos del brief pasan a «Más insumos».
+    v1.0 (2026-11-27) Primera versión desde el Brief Estratégico de Marca y la Investigación de Contenido.
+  Mapa de bloques:
+    01 Encabezado · 02 Portada · 03 Franja de confianza · 04 Problema · 05 Catálogo · 06 Combo Cuaja + Colorea
+    07 Calculadora de dosis · 08 Por qué EVC · 09 Para quién · 10 Cómo pedir · 11 Preguntas · 12 Cierre · 13 Pie
+  Pendientes por confirmar con el cliente (ver README):
+    - «Distribuidor oficial / autorizado / exclusivo» de BIXA (hoy dice «distribuidor de Cuajo BIXA»)
+    - Precios, mínimos de compra y condiciones de envío
+    - Disponibilidad de los insumos de «Más insumos» (vienen del brief, no del catálogo BIXA)
+    - Fotos reales de queseras, clientes y almacén; testimonios con permiso
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Verde del logo de EVC como color de marca; rojo y naranja onoto como acento de producto (BIXA); crema leche de fondo. */
+:root {
+  --verde: #048F40;
+  --verde-700: #03733A;
+  --verde-900: #0B2E1B;
+  --verde-50: #E3F2E8;
+  --onoto: #CA3625;
+  --naranja: #E8892B;
+  --crema: #F6EFE3;
+  --crema-2: #EFE6D6;
+  --tinta: #17201A;
+  --tinta-2: #46504A;
+  --mute: #6E776F;
+  --linea: rgba(23, 32, 26, .12);
+  --font-display: "Montserrat", "Poppins", system-ui, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --r: 18px;
+  --space: clamp(64px, 9vw, 112px);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+body { margin: 0; background: var(--crema); color: var(--tinta); font-family: var(--font-body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 5.6vw, 4.1rem); font-weight: 800; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -.015em; }
+h3 { font-size: 1.12rem; font-weight: 700; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--naranja); outline-offset: 3px; border-radius: 4px; }
+.kicker { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: .74rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--verde); }
+.kicker::before { content: ""; width: 22px; height: 2px; background: currentColor; }
+.lead { font-size: 1.15rem; color: var(--tinta-2); max-width: 62ch; }
+.sec { padding-block: var(--space); }
+.sec-head { display: grid; gap: 16px; margin-bottom: 48px; max-width: 760px; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 60; background: var(--tinta); color: #fff; padding: 10px 14px; font-weight: 700; border-radius: 8px; }
+.skip:focus { top: 10px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 700 .98rem/1.2 var(--font-display); text-decoration: none; border: 0; cursor: pointer; padding: 16px 24px; border-radius: 999px; background: var(--verde); color: #fff; transition: transform .18s ease, background .18s ease; text-align: center; }
+.btn:hover { background: var(--verde-700); transform: translateY(-2px); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-line { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
+.btn-line:hover { background: var(--tinta); color: #fff; }
+.btn-light { background: #fff; color: var(--verde-700); }
+.btn-light:hover { background: var(--crema); }
+
+/* 01 Encabezado */
+header.top { position: sticky; top: 0; z-index: 40; background: rgba(246, 239, 227, .92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linea); }
+header.top .wrap { display: flex; align-items: center; gap: 24px; padding-block: 10px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex: none; }
+.brand img { width: 48px; height: 48px; }
+.brand-txt { display: grid; line-height: 1.1; }
+.brand-txt b { font-family: var(--font-display); font-weight: 800; letter-spacing: .14em; font-size: .95rem; }
+.brand-txt small { font-size: .74rem; color: var(--mute); letter-spacing: .04em; }
+.menu { display: flex; gap: 26px; margin-left: auto; }
+.menu a { text-decoration: none; font: 600 .86rem/1 var(--font-display); color: var(--tinta-2); }
+.menu a:hover { color: var(--verde); }
+.top .btn { padding: 11px 18px; font-size: .86rem; flex: none; }
+@media (max-width: 900px) { .menu { display: none; } .top .btn { margin-left: auto; } }
+@media (max-width: 420px) { .brand-txt small { display: none; } .top .btn span { display: none; } .top .btn { padding: 11px; } }
+
+/* 02 Portada */
+.hero { position: relative; overflow: hidden; padding-block: clamp(40px, 7vw, 88px) clamp(56px, 8vw, 104px); }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+.hero h1 .acc { color: var(--verde); }
+.hero .lead { margin-top: 22px; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-note { margin-top: 18px; font-size: .92rem; color: var(--mute); }
+.hero-art { position: relative; width: 100%; max-width: 540px; justify-self: center; }
+.hero-art .disc { position: absolute; left: 6%; right: 6%; bottom: 4%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #F2A04A 0%, var(--naranja) 32%, var(--onoto) 74%, #8E2316 100%); box-shadow: 0 40px 80px -30px rgba(165, 42, 28, .5); }
+.hero-art img.bottles { position: relative; width: 78%; margin: 0 auto; filter: drop-shadow(0 24px 24px rgba(0,0,0,.25)); }
+.badge { position: absolute; z-index: 2; background: #fff; border-radius: 14px; padding: 12px 16px; box-shadow: 0 18px 40px -18px rgba(23,32,26,.35); font: 700 .86rem/1.25 var(--font-display); display: flex; gap: 10px; align-items: center; }
+.badge i { width: 10px; height: 10px; border-radius: 50%; background: var(--verde); flex: none; }
+.badge.b1 { left: -2%; top: 8%; }
+.badge.b2 { right: -2%; bottom: 10%; }
+@media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } .hero-art { max-width: 320px; order: -1; } .badge.b1 { left: 0; } .badge.b2 { right: 0; } }
+
+/* 03 Franja */
+.strip { background: var(--verde-900); color: var(--crema); }
+.strip ul { list-style: none; margin: 0; padding: 22px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.strip li { display: flex; align-items: center; gap: 12px; font: 600 .95rem/1.3 var(--font-display); }
+.strip svg { width: 26px; height: 26px; stroke: #7FD39E; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+@media (max-width: 900px) { .strip ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .strip ul { grid-template-columns: 1fr; } }
+
+/* 04 Problema */
+.pains { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.pain { background: #fff; border-radius: var(--r); padding: 26px 22px; border: 1px solid var(--linea); }
+.pain q { display: block; font: 700 1.05rem/1.35 var(--font-display); quotes: "«" "»"; margin-bottom: 12px; }
+.pain p { color: var(--tinta-2); font-size: .98rem; }
+.turn { margin-top: 40px; padding: 28px 30px; border-left: 4px solid var(--verde); background: var(--crema-2); border-radius: 0 var(--r) var(--r) 0; font-size: 1.12rem; max-width: 860px; }
+.turn b { color: var(--verde-700); }
+@media (max-width: 980px) { .pains { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .pains { grid-template-columns: 1fr; } }
+
+/* 05 Catálogo */
+.cat { background: #fff; }
+.maker { display: flex; align-items: center; gap: 18px; padding: 18px 22px; border-radius: var(--r); background: var(--crema); border: 1px solid var(--linea); margin-bottom: 28px; max-width: 760px; }
+.maker img { width: 56px; flex: none; }
+.maker p { font-size: .98rem; color: var(--tinta-2); }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.tab { font: 700 .9rem/1 var(--font-display); padding: 12px 18px; border-radius: 999px; border: 2px solid var(--linea); background: transparent; color: var(--tinta-2); cursor: pointer; }
+.tab:hover { border-color: var(--verde); color: var(--verde); }
+.tab[aria-selected="true"] { background: var(--verde); border-color: var(--verde); color: #fff; }
+.panel { display: grid; grid-template-columns: .85fr 1.15fr; gap: 36px; align-items: start; }
+.panel[hidden] { display: none; }
+.panel-intro { position: sticky; top: 100px; display: grid; gap: 14px; }
+.panel-intro .role { font-size: .84rem; color: var(--mute); text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+.panel-intro .shot { background: var(--crema); border-radius: 22px; padding: 22px; display: grid; place-items: center; min-height: 260px; }
+.panel-intro .shot img { max-height: 300px; width: auto; filter: drop-shadow(0 16px 18px rgba(0,0,0,.18)); }
+.panel-intro .shot.photo { padding: 0; overflow: hidden; background: #fff; border: 1px solid var(--linea); }
+.panel-intro .shot.photo img { max-height: none; width: 100%; filter: none; }
+.panel-intro blockquote { margin: 4px 0 0; font: 700 1.15rem/1.35 var(--font-display); color: var(--verde-700); }
+.prods { display: grid; gap: 14px; }
+.prod { border: 1px solid var(--linea); border-radius: var(--r); padding: 20px 22px; display: grid; gap: 10px; background: var(--crema); }
+.prod.has-img { grid-template-columns: 84px 1fr; column-gap: 18px; align-items: start; }
+.prod.has-img > img { grid-row: span 4; width: 84px; filter: drop-shadow(0 8px 10px rgba(0,0,0,.18)); }
+.prod h3 { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.prod h3 small { font: 600 .8rem/1 var(--font-body); color: var(--mute); }
+.lbl { font: 700 .7rem/1 var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: #fff; padding: 6px 9px; border-radius: 6px; }
+.lbl.rojo { background: #D3242B; } .lbl.verde { background: #1E9E4A; } .lbl.azul { background: #1F4FA8; } .lbl.vino { background: #8E1F25; } .lbl.negro { background: #1C1C1C; } .lbl.naranja { background: #E25B1C; } .lbl.navy { background: #183F95; }
+.prod p { color: var(--tinta-2); font-size: .98rem; }
+.spec { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin: 0; }
+.spec div { background: #fff; border-radius: 10px; padding: 10px 12px; border: 1px solid var(--linea); }
+.spec dt { font: 700 .68rem/1.2 var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.spec dd { margin: 4px 0 0; font: 700 .98rem/1.3 var(--font-display); }
+.prod .ask { justify-self: start; font: 700 .86rem/1 var(--font-display); color: var(--verde-700); text-decoration: none; }
+.prod .ask:hover { text-decoration: underline; }
+.prod.has-img .spec, .prod.has-img .ask, .prod.has-img p { grid-column: 2; }
+.fine { margin-top: 26px; font-size: .88rem; color: var(--mute); max-width: 80ch; }
+@media (max-width: 900px) { .panel { grid-template-columns: 1fr; } .panel-intro { position: static; } .panel-intro .shot { min-height: 0; } .panel-intro .shot img { max-height: 220px; } }
+@media (max-width: 520px) { .prod.has-img { grid-template-columns: 56px 1fr; column-gap: 14px; } .prod.has-img > img { width: 56px; } .prod.has-img .spec { grid-column: 1 / -1; } }
+
+/* 06 Combo */
+.combo { background: var(--verde-900); color: #fff; position: relative; overflow: hidden; }
+.combo::after { content: ""; position: absolute; right: -140px; top: -140px; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, var(--naranja) 0%, var(--onoto) 70%); opacity: .4; }
+.combo .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.combo .kicker { color: #FFC58A; }
+.combo .lead { color: rgba(255,255,255,.86); margin-top: 18px; }
+.combo-imgs { display: flex; align-items: flex-end; gap: 6px; margin-top: 30px; }
+.combo-imgs img { height: 170px; width: auto; filter: drop-shadow(0 14px 16px rgba(0,0,0,.35)); }
+.combo-imgs span { font: 800 2.2rem/1 var(--font-display); color: #FFC58A; align-self: center; padding: 0 10px; }
+.combo-card { background: #fff; color: var(--tinta); border-radius: 24px; padding: 30px; display: grid; gap: 16px; }
+.combo-card ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+.combo-card li { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; }
+.combo-card li b { font-family: var(--font-display); }
+.combo-card li span.n { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--verde-50); color: var(--verde-700); font: 800 1rem/1 var(--font-display); }
+.combo-card li p { color: var(--tinta-2); font-size: .96rem; }
+.combo-card .btn { width: 100%; }
+.combo-card small { color: var(--mute); font-size: .84rem; text-align: center; }
+@media (max-width: 900px) { .combo .wrap { grid-template-columns: 1fr; } .combo-imgs img { height: 130px; } }
+
+/* 07 Calculadora */
+.calc-box { display: grid; grid-template-columns: 1fr 1fr; background: #fff; border-radius: 24px; overflow: hidden; border: 1px solid var(--linea); }
+.calc-in, .calc-out { padding: clamp(24px, 4vw, 40px); display: grid; gap: 18px; align-content: start; }
+.calc-out { background: var(--verde-900); color: var(--crema); }
+label.f { display: grid; gap: 8px; font: 700 .9rem/1.2 var(--font-display); }
+label.f input, label.f select { font: 600 1.05rem/1.2 var(--font-body); padding: 14px 16px; border-radius: 12px; border: 2px solid var(--linea); background: var(--crema); color: var(--tinta); width: 100%; }
+label.f input:focus, label.f select:focus { border-color: var(--verde); outline: none; }
+.range-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { font: 700 .86rem/1 var(--font-display); padding: 10px 14px; border-radius: 999px; border: 2px solid var(--linea); background: transparent; cursor: pointer; color: var(--tinta-2); }
+.chip:hover { border-color: var(--verde); color: var(--verde); }
+.big { font: 800 clamp(2.4rem, 6vw, 3.6rem)/1 var(--font-display); color: #fff; }
+.big small { font-size: .4em; font-weight: 700; color: #FFC58A; margin-left: 6px; }
+.out-row { display: grid; gap: 4px; padding-top: 16px; border-top: 1px solid rgba(246,239,227,.16); }
+.out-row span { font-size: .8rem; color: rgba(246,239,227,.7); text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+.out-row b { font: 700 1.15rem/1.35 var(--font-display); }
+.calc-out p.note { font-size: .88rem; color: rgba(246,239,227,.72); }
+@media (max-width: 860px) { .calc-box { grid-template-columns: 1fr; } }
+
+/* 08 Por qué EVC */
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.why article { background: #fff; border-radius: var(--r); padding: 28px 24px; display: grid; gap: 12px; align-content: start; border: 1px solid var(--linea); }
+.why svg { width: 34px; height: 34px; stroke: var(--verde); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.why p { color: var(--tinta-2); font-size: .98rem; }
+@media (max-width: 900px) { .why { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .why { grid-template-columns: 1fr; } }
+
+/* 09 Para quién */
+.who { background: var(--crema-2); }
+.who-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.who-card { background: #fff; border-radius: 24px; padding: 30px 26px; display: grid; gap: 14px; align-content: start; }
+.who-card .tag { justify-self: start; font: 700 .74rem/1 var(--font-display); letter-spacing: .16em; text-transform: uppercase; color: var(--verde-700); background: var(--verde-50); padding: 7px 10px; border-radius: 999px; }
+.who-card ul { margin: 0; padding-left: 18px; color: var(--tinta-2); font-size: .98rem; display: grid; gap: 6px; }
+.who-card a { margin-top: 6px; font: 700 .92rem/1 var(--font-display); color: var(--verde-700); text-decoration: none; }
+.who-card a:hover { text-decoration: underline; }
+@media (max-width: 900px) { .who-grid { grid-template-columns: 1fr; } }
+
+/* 10 Cómo pedir */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+.steps li { counter-increment: s; border-top: 3px solid var(--verde); padding-top: 22px; display: grid; gap: 10px; }
+.steps li::before { content: "0" counter(s); font: 800 2.4rem/1 var(--font-display); color: var(--naranja); }
+.steps p { color: var(--tinta-2); }
+@media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+
+/* 11 Preguntas */
+.faq { background: #fff; }
+.faq-list { display: grid; gap: 12px; max-width: 860px; }
+details { border: 1px solid var(--linea); border-radius: 14px; background: var(--crema); }
+summary { list-style: none; cursor: pointer; padding: 20px 56px 20px 22px; font: 700 1.04rem/1.35 var(--font-display); position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 1.6rem; color: var(--verde); font-weight: 600; }
+details[open] summary::after { content: "–"; }
+details > div { padding: 0 22px 22px; color: var(--tinta-2); }
+
+/* 12 Cierre */
+.close { background: var(--verde); color: #fff; text-align: center; }
+.close img.seal { width: 96px; margin: 0 auto 22px; }
+.close h2 { color: #fff; max-width: 840px; margin: 0 auto; }
+.close h2 .acc { color: #FFE08A; }
+.close .lead { color: rgba(255,255,255,.88); margin: 20px auto 0; }
+.close .hero-cta { justify-content: center; }
+.close .btn { background: #fff; color: var(--verde-700); }
+.close .btn:hover { background: var(--crema); }
+.close .btn-line { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.6); }
+.close .btn-line:hover { background: rgba(255,255,255,.12); }
+
+/* 13 Pie */
+footer { background: var(--verde-900); color: rgba(246,239,227,.74); font-size: .92rem; padding-block: 48px 32px; }
+.foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+.foot h4 { font: 700 .8rem/1 var(--font-display); letter-spacing: .16em; text-transform: uppercase; color: #fff; margin: 0 0 14px; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.foot a { text-decoration: none; }
+.foot a:hover { color: #7FD39E; }
+.foot .brand-txt b { color: #fff; }
+.foot .brand-txt small { color: rgba(246,239,227,.6); }
+.disclaimer { margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(246,239,227,.12); font-size: .82rem; display: grid; gap: 8px; }
+@media (max-width: 760px) { .foot { grid-template-columns: 1fr; } }
+
+/* Botón flotante de WhatsApp */
+.wa-float { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 50; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); transition: transform .18s ease; }
+.wa-float:hover { transform: scale(1.06); }
+.wa-float svg { width: 30px; height: 30px; }
+
+/* Aparición suave (solo con JS; sin él todo se ve) */
+.js .rv { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.js .rv.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol>
+</svg>
+
+<!-- 01 Encabezado -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="EVC Distribuciones, inicio">
+      <img src="img/logo-evc.webp?v=20261127b" width="48" height="48" alt="">
+      <span class="brand-txt"><b>EVC DISTRIBUCIONES</b><small>Distribuidor de Cuajo BIXA</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#combo">Combo</a>
+      <a href="#dosis">Dosis</a>
+      <a href="#por-que">Por qué EVC</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn" data-wa="Hola, quiero información sobre el Cuajo BIXA" href="#contacto"><svg><use href="#wa"/></svg><span>Pide por WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- 02 Portada -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Cuajo · Quimosina · Fermentos · Onoto</span>
+      <h1 style="margin-top:18px">Lo que le pones a tu leche <span class="acc">se nota en tu queso.</span></h1>
+      <p class="lead">EVC Distribuciones lleva a tu quesera el Cuajo BIXA líquido y en polvo, quimosina, fermentos lácticos y colorante de onoto en un solo pedido. Con ficha técnica, asesoría de dosis y envíos a toda Venezuela.</p>
+      <div class="hero-cta">
+        <a class="btn" data-wa="Hola, quiero información sobre el Cuajo BIXA" href="#contacto"><svg><use href="#wa"/></svg>Pide tu Cuajo BIXA por WhatsApp</a>
+        <a class="btn btn-line" href="#catalogo">Ver catálogo</a>
+      </div>
+      <p class="hero-note">¿Tienes una planta? <a href="#contacto" data-wa="Hola, quiero cotizar insumos para mi planta">Cotiza por volumen</a> con fichas técnicas.</p>
+    </div>
+    <div class="hero-art">
+      <div class="disc" aria-hidden="true"></div>
+      <img class="bottles" src="img/hero-cuajos.webp?v=20261127b" width="814" height="1000" alt="Cuajo líquido BIXA en sus tres concentraciones: etiqueta roja, verde y azul" fetchpriority="high">
+      <div class="badge b1"><i></i>Leche de vaca, cabra, oveja y búfala</div>
+      <div class="badge b2"><i style="background:var(--naranja)"></i>Más de 30 años en el mercado quesero</div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Franja de confianza -->
+<section class="strip" aria-label="Lo que incluye cada pedido">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Envíos a toda Venezuela</li>
+      <li><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>Ficha técnica en cada producto</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>Asesoría de dosis por WhatsApp</li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-7 6-11Z"/></svg>Colorante vegetal de onoto</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 04 Problema -->
+<section class="sec" id="problema">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Lo que vemos en las queseras</span>
+      <h2>A veces el problema no es la leche ni tu mano. Es el insumo.</h2>
+    </div>
+    <div class="pains">
+      <article class="pain rv"><q>Si la cuajada no sale, pierdo la leche de todo el día.</q><p>Cuajada lenta o blanda, lotes que no salen iguales y una tina completa en riesgo.</p></article>
+      <article class="pain rv"><q>Mi queso está bueno, pero se ve pálido.</q><p>Al lado del queso de la competencia, el color también vende.</p></article>
+      <article class="pain rv"><q>Nadie me explica cuánto usar; lo hago al ojo.</q><p>Sin dosis clara, el rendimiento por litro baja y el sabor cambia.</p></article>
+      <article class="pain rv"><q>Necesito un proveedor que no me deje mal.</q><p>Insumos difíciles de conseguir, pedidos que llegan tarde y nadie que responda.</p></article>
+    </div>
+    <p class="turn rv">Un cuajo que no rinde, un color que no pega o un proveedor que no llega te cuestan producción y clientes. <b>EVC reúne lo que necesitas para cuajar, fermentar y colorear en un solo proveedor</b>, con envíos a todo el país y alguien que te explica cómo usarlo.</p>
+  </div>
+</section>
+
+<!-- 05 Catálogo -->
+<section class="sec cat" id="catalogo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Catálogo 2026</span>
+      <h2>Todo lo que tu queso necesita para salir bien.</h2>
+      <p class="lead">El Cuajo BIXA en líquido y en polvo, la quimosina, los fermentos y el colorante de onoto, con los datos de su catálogo oficial para que sepas qué pedir.</p>
+    </div>
+    <div class="maker rv">
+      <img src="img/logo-bixa.webp?v=20261127b" width="240" height="272" alt="Logo de BIXA" loading="lazy">
+      <p><b>BIXA</b> es la marca de Corporación Cubix, C.A., empresa familiar con más de 30 años en el mercado quesero latinoamericano. Su principio activo es la renina, la enzima que actúa sobre la caseína de la leche para formar la cuajada.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Líneas de producto">
+      <button class="tab" role="tab" id="t-liquido" aria-controls="p-liquido" aria-selected="true">Cuajo líquido</button>
+      <button class="tab" role="tab" id="t-polvo" aria-controls="p-polvo" aria-selected="false">Cuajo en polvo</button>
+      <button class="tab" role="tab" id="t-quimosina" aria-controls="p-quimosina" aria-selected="false">Quimosina</button>
+      <button class="tab" role="tab" id="t-fermentos" aria-controls="p-fermentos" aria-selected="false">Fermentos lácticos</button>
+      <button class="tab" role="tab" id="t-onoto" aria-controls="p-onoto" aria-selected="false">Colorante de onoto</button>
+      <button class="tab" role="tab" id="t-mas" aria-controls="p-mas" aria-selected="false">Más insumos</button>
+    </div>
+
+    <!-- Cuajo líquido -->
+    <div class="panel" role="tabpanel" id="p-liquido" aria-labelledby="t-liquido">
+      <div class="panel-intro">
+        <span class="role">Coagulantes · 01</span>
+        <div class="shot"><img src="img/hero-cuajos.webp?v=20261127b" width="814" height="1000" alt="Cuajo líquido BIXA en etiqueta roja, verde y azul" loading="lazy"></div>
+        <p>Tres concentraciones, identificadas por el color de la etiqueta. Mientras más concentrado el cuajo, menos cantidad necesitas por cada 100 litros de leche.</p>
+        <blockquote>«Cuajo BIXA te ayuda a sacar una cuajada firme y pareja, tina tras tina.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod has-img">
+          <img src="img/cuajo-liquido-rojo.webp?v=20261127b" width="334" height="901" alt="Cuajo líquido BIXA etiqueta roja" loading="lazy">
+          <h3><span class="lbl rojo">Etiqueta roja</span> Cuajo líquido 1:12.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>25 a 30 ml</dd></div><div><dt>Rinde</dt><dd>3.300 a 4.000 L por 1 L</dd></div><div><dt>Actividad</dt><dd>158 IMCU/ml</dd></div><div><dt>Empaque</dt><dd>12 × 1 L · 12 × ½ L</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo líquido BIXA etiqueta roja (1:12.000)">Pedir etiqueta roja →</a>
+        </article>
+        <article class="prod has-img">
+          <img src="img/cuajo-liquido-verde.webp?v=20261127b" width="327" height="901" alt="Cuajo líquido BIXA etiqueta verde" loading="lazy">
+          <h3><span class="lbl verde">Etiqueta verde</span> Cuajo líquido 1:50.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>6 a 9 ml</dd></div><div><dt>Rinde</dt><dd>5.500 a 8.300 L por ½ L</dd></div><div><dt>Actividad</dt><dd>660 IMCU/ml</dd></div><div><dt>Empaque</dt><dd>12 × ½ L</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo líquido BIXA etiqueta verde (1:50.000)">Pedir etiqueta verde →</a>
+        </article>
+        <article class="prod has-img">
+          <img src="img/cuajo-liquido-azul.webp?v=20261127b" width="337" height="901" alt="Cuajo líquido BIXA etiqueta azul, concentrado" loading="lazy">
+          <h3><span class="lbl azul">Azul · concentrado</span> Cuajo líquido 1:150.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>1,6 a 2,4 ml</dd></div><div><dt>Rinde</dt><dd>41.600 a 62.500 L por 1 L</dd></div><div><dt>Actividad</dt><dd>1.980 IMCU/ml</dd></div><div><dt>Empaque</dt><dd>12 × 1 L</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo líquido BIXA concentrado azul (1:150.000)">Pedir concentrado azul →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- Cuajo en polvo -->
+    <div class="panel" role="tabpanel" id="p-polvo" aria-labelledby="t-polvo" hidden>
+      <div class="panel-intro">
+        <span class="role">Coagulantes · 02</span>
+        <div class="shot"><img src="img/cuajo-polvo.webp?v=20261127b" width="700" height="581" alt="Cuajo en polvo BIXA en caja y frasco" loading="lazy"></div>
+        <p>El Cuajo BIXA en formato seco. Ocupa poco espacio y es fácil de almacenar y transportar.</p>
+        <blockquote>«Ideal si despachas lejos o guardas inventario.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod">
+          <h3><span class="lbl vino">500 g</span> Cuajo en polvo 1:150.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>2 a 3 g</dd></div><div><dt>Rinde</dt><dd>16.600 a 25.000 L</dd></div><div><dt>Actividad</dt><dd>1.980 IMCU/g</dd></div><div><dt>Empaque</dt><dd>12 × 500 g · 24 × 500 g</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo en polvo BIXA de 500 g">Pedir 500 g →</a>
+        </article>
+        <article class="prod">
+          <h3><span class="lbl vino">100 g</span> Cuajo en polvo 1:100.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>3 a 5 g</dd></div><div><dt>Rinde</dt><dd>2.000 a 3.300 L</dd></div><div><dt>Actividad</dt><dd>1.320 IMCU/g</dd></div><div><dt>Empaque</dt><dd>6 × 100 g</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo en polvo BIXA de 100 g">Pedir 100 g →</a>
+        </article>
+        <article class="prod">
+          <h3><span class="lbl vino">25 g</span> Cuajo en polvo 1:100.000</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>3 a 5 g</dd></div><div><dt>Rinde</dt><dd>500 a 800 L</dd></div><div><dt>Actividad</dt><dd>1.320 IMCU/g</dd></div><div><dt>Empaque</dt><dd>12 × 25 g</dd></div></dl>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el Cuajo en polvo BIXA de 25 g">Pedir 25 g →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- Quimosina -->
+    <div class="panel" role="tabpanel" id="p-quimosina" aria-labelledby="t-quimosina" hidden>
+      <div class="panel-intro">
+        <span class="role">Coagulantes · 03</span>
+        <div class="shot"><img src="img/quimosina.webp?v=20261127b" width="560" height="723" alt="Envase de Quimosina PROTECOM Q de 500 g" loading="lazy"></div>
+        <p>Enzima que coagula la leche destinada a quesos madurados. Conserva las características del queso y evita sabores indeseables.</p>
+        <blockquote>«Para el queso que tiene que madurar bien.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod">
+          <h3><span class="lbl negro">500 g</span> Quimosina PROTECOM Q</h3>
+          <dl class="spec"><div><dt>Dosis / 100 L</dt><dd>1,2 a 1,5 g</dd></div><div><dt>Rinde</dt><dd>33.300 a 41.600 L por envase</dd></div><div><dt>Actividad</dt><dd>2.100 IMCU/g</dd></div><div><dt>Empaque</dt><dd>500 g</dd></div></dl>
+          <p>Para cualquier tipo de queso, principalmente quesos madurados.</p>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero información sobre la Quimosina PROTECOM Q">Pedir quimosina →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- Fermentos -->
+    <div class="panel" role="tabpanel" id="p-fermentos" aria-labelledby="t-fermentos" hidden>
+      <div class="panel-intro">
+        <span class="role">Cultivos · 04</span>
+        <div class="shot photo"><img src="img/fermentos.webp?v=20261127b" width="900" height="384" alt="Sobres de fermentos Lyobac-D OTC 5, OTC 6 y HD 094" loading="lazy"></div>
+        <p>Cultivos lácticos liofilizados de inoculación directa, marca Lyobac-D de Mofin Alce Group (Italia). Al desarrollarse en la leche, dan al queso madurado su textura, sabor y olor.</p>
+        <blockquote>«La textura y el sabor del queso madurado empiezan aquí.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod">
+          <h3><span class="lbl navy">Sobre de 25 U</span> Lyobac-D OTC 5 y OTC 6</h3>
+          <dl class="spec"><div><dt>1 sobre para</dt><dd>2.500 L de leche</dd></div><div><dt>Aplicación</dt><dd>Queso Gouda y Edam</dd></div></dl>
+          <p>Composición: <em>Lactococcus lactis</em> subsp. <em>lactis</em>, <em>Lactococcus lactis</em> subsp. <em>cremoris</em> y <em>Streptococcus thermophilus</em>.</p>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero información sobre los fermentos Lyobac-D OTC 5 / OTC 6">Pedir OTC 5 / OTC 6 →</a>
+        </article>
+        <article class="prod">
+          <h3><span class="lbl navy">Sobre de 10 U</span> Lyobac-D HD 094</h3>
+          <dl class="spec"><div><dt>1 sobre para</dt><dd>1.000 L de leche</dd></div><div><dt>Aplicación</dt><dd>Queso tipo parmesano</dd></div></dl>
+          <p>Composición: <em>Streptococcus thermophilus</em>, <em>Lactobacillus delbrueckii</em> subsp. <em>bulgaricus</em> y <em>Lactobacillus helveticus</em>.</p>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero información sobre el fermento Lyobac-D HD 094">Pedir HD 094 →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- Onoto -->
+    <div class="panel" role="tabpanel" id="p-onoto" aria-labelledby="t-onoto" hidden>
+      <div class="panel-intro">
+        <span class="role">Colorantes · 05</span>
+        <div class="shot"><img src="img/onoto-os.webp?v=20261127b" width="460" height="527" alt="Cuñete de colorante vegetal de onoto BIXA" loading="lazy"></div>
+        <p>Colorante vegetal de onoto (<em>Bixa orellana</em>). Hidrosoluble para productos a base de agua; oleosoluble para productos con grasa. Uso industrial. Agítese antes de usar.</p>
+        <blockquote>«El color de tu queso viene de una semilla: el onoto.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod has-img">
+          <img src="img/onoto-ws.webp?v=20261127b" width="460" height="621" alt="Colorante de onoto hidrosoluble W/S" loading="lazy">
+          <h3><span class="lbl naranja">W/S · hidrosoluble</span> Colorante de onoto</h3>
+          <dl class="spec"><div><dt>Dosis</dt><dd>0,04 % a 0,1 %</dd></div><div><dt>Color</dt><dd>Del amarillo al rojo-naranja</dd></div><div><dt>Concentración</dt><dd>1,4 % norbixina</dd></div><div><dt>Empaque</dt><dd>12 × 900 cc · cuñete de 15 L</dd></div></dl>
+          <p>Para helados, cereales, tortas, bebidas y otros alimentos a base de agua.</p>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el colorante de onoto hidrosoluble W/S">Pedir onoto W/S →</a>
+        </article>
+        <article class="prod has-img">
+          <img src="img/onoto-os.webp?v=20261127b" width="460" height="527" alt="Colorante de onoto oleosoluble B-4200 O/S" loading="lazy">
+          <h3><span class="lbl naranja">B-4200 O/S · oleosoluble</span> Colorante de onoto</h3>
+          <dl class="spec"><div><dt>Dosis</dt><dd>0,01 % a 0,05 %</dd></div><div><dt>Color</dt><dd>Del amarillo al naranja</dd></div><div><dt>Concentración</dt><dd>4 % bixina</dd></div><div><dt>Empaque</dt><dd>10 L</dd></div></dl>
+          <p>Para quesos procesados, tortas, margarinas, mantecas, pasapalos y cárnicos.</p>
+          <a class="ask" href="#contacto" data-wa="Hola, quiero el colorante de onoto oleosoluble B-4200 O/S">Pedir onoto O/S →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- Más insumos (del brief; confirmar disponibilidad) -->
+    <div class="panel" role="tabpanel" id="p-mas" aria-labelledby="t-mas" hidden>
+      <div class="panel-intro">
+        <span class="role">Para lácteos, snacks y embutidos</span>
+        <h3 style="font-size:1.5rem">Más insumos</h3>
+        <p>Además de la línea BIXA, te conseguimos insumos para deslactosar, hacer yogur, dar sabor y empacar. Pregunta por la disponibilidad de cada uno.</p>
+        <blockquote>«Cuajo, color, sabor y empaque en un solo pedido.»</blockquote>
+      </div>
+      <div class="prods">
+        <article class="prod"><h3>Lactasa MAYALACT 5000</h3><p>Enzima para leches deslactosadas.</p><a class="ask" href="#contacto" data-wa="Hola, quiero información sobre la Lactasa MAYALACT 5000">Consultar →</a></article>
+        <article class="prod"><h3>Cultivo para yogur Lyobac-D YO DX 101</h3><p>Cultivo liofilizado para yogur espeso y suave.</p><a class="ask" href="#contacto" data-wa="Hola, quiero información sobre el cultivo para yogur YO DX 101">Consultar →</a></article>
+        <article class="prod"><h3>Cúrcuma L-5000</h3><p>Colorante de origen natural para snacks, postres y aderezos.</p><a class="ask" href="#contacto" data-wa="Hola, quiero información sobre la Cúrcuma L-5000">Consultar →</a></article>
+        <article class="prod"><h3>Sabor a Cheddar · Sabor a Tocineta · Humo líquido</h3><p>Sabores para snacks, salsas y embutidos.</p><a class="ask" href="#contacto" data-wa="Hola, quiero información sobre los sabores para snacks y embutidos">Consultar →</a></article>
+        <article class="prod"><h3>Bolsas termoencogibles para quesos madurados</h3><p>Empaque de alta barrera para que el queso madure protegido.</p><a class="ask" href="#contacto" data-wa="Hola, quiero información sobre las bolsas para quesos madurados">Consultar →</a></article>
+      </div>
+    </div>
+
+    <p class="fine">EVC Distribuciones es distribuidor. BIXA es una marca de Corporación Cubix, C.A.; Lyobac-D es de Mofin Alce Group y PROTECOM Q de su fabricante. Dosis y rendimientos del Catálogo BIXA Venezuela 2026, calculados con la dosis recomendada: el resultado real depende de la leche, la temperatura y el proceso. Sigue siempre la etiqueta del producto. Precios: consúltalos por WhatsApp.</p>
+  </div>
+</section>
+
+<!-- 06 Combo -->
+<section class="sec combo" id="combo">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Combo estrella</span>
+      <h2 style="margin-top:16px">Primero cuaja bien. Después dale el color que vende.</h2>
+      <p class="lead">El combo <b>Cuaja + Colorea</b> une el Cuajo BIXA y el colorante vegetal de onoto, con asesoría de dosis por WhatsApp según el queso que haces.</p>
+      <div class="combo-imgs" aria-hidden="true">
+        <img src="img/cuajo-liquido-azul.webp?v=20261127b" width="337" height="901" alt="" loading="lazy">
+        <span>+</span>
+        <img src="img/onoto-ws.webp?v=20261127b" width="460" height="621" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="combo-card rv">
+      <ol>
+        <li><span class="n">1</span><div><b>Cuajo BIXA</b><p>Líquido o en polvo, en la concentración que va con tu volumen de leche.</p></div></li>
+        <li><span class="n">2</span><div><b>Colorante de onoto</b><p>Colorante vegetal, la misma semilla de la cocina venezolana, hecho para la industria.</p></div></li>
+        <li><span class="n">3</span><div><b>Asesoría de dosis</b><p>Nos dices qué queso haces y cuántos litros, y te decimos cuánto usar de cada uno.</p></div></li>
+      </ol>
+      <a class="btn" data-wa="Hola, quiero el combo Cuaja + Colorea" href="#contacto"><svg><use href="#wa"/></svg>Quiero mi combo Cuaja + Colorea</a>
+      <small>Pregúntanos por el precio especial de temporada.</small>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Calculadora de dosis -->
+<section class="sec" id="dosis">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">No es magia: es la dosis correcta</span>
+      <h2>¿Qué cuajo necesito y cuánto uso?</h2>
+      <p class="lead">Elige el producto y escribe cuántos litros de leche vas a cuajar. La cuenta usa la dosis recomendada del catálogo BIXA. Después te la ajustamos a tu leche.</p>
+    </div>
+    <div class="calc-box rv">
+      <form class="calc-in" id="calc" onsubmit="return false">
+        <label class="f">Producto
+          <select id="prod">
+            <option value="rojo">Cuajo líquido etiqueta roja · 1:12.000</option>
+            <option value="verde">Cuajo líquido etiqueta verde · 1:50.000</option>
+            <option value="azul" selected>Cuajo líquido azul concentrado · 1:150.000</option>
+            <option value="p500">Cuajo en polvo 500 g · 1:150.000</option>
+            <option value="p100">Cuajo en polvo 100 g · 1:100.000</option>
+            <option value="p25">Cuajo en polvo 25 g · 1:100.000</option>
+            <option value="quimo">Quimosina PROTECOM Q · 500 g</option>
+          </select>
+        </label>
+        <label class="f">Litros de leche
+          <input id="litros" type="number" inputmode="decimal" min="1" max="100000" step="1" value="100">
+        </label>
+        <div class="range-row" aria-label="Valores rápidos">
+          <button type="button" class="chip" data-l="20">20 L</button>
+          <button type="button" class="chip" data-l="100">100 L</button>
+          <button type="button" class="chip" data-l="500">500 L</button>
+          <button type="button" class="chip" data-l="1000">1.000 L</button>
+          <button type="button" class="chip" data-l="5000">5.000 L</button>
+        </div>
+        <label class="f">¿Qué queso haces?
+          <select id="queso">
+            <option>Queso blanco</option>
+            <option>Queso llanero</option>
+            <option>Queso de mano</option>
+            <option>Queso semiduro</option>
+            <option>Mozzarella</option>
+            <option>Queso amarillo</option>
+            <option>Queso madurado</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <p style="font-size:.92rem;color:var(--mute)">Diluye el cuajo en agua sin cloro antes de agregarlo: el cloro afecta la enzima.</p>
+      </form>
+      <div class="calc-out" aria-live="polite">
+        <span class="kicker" style="color:#FFC58A" id="out-name">Cuajo líquido azul · 1:150.000</span>
+        <div class="big" id="dose">1,6 – 2,4<small>ml</small></div>
+        <div class="out-row"><span>Un envase te alcanza para</span><b id="rinde">—</b></div>
+        <a class="btn btn-light" id="calc-wa" href="#contacto" data-wa=""><svg><use href="#wa"/></svg>Ajustar mi dosis por WhatsApp</a>
+        <p class="note">Dosis de referencia del catálogo BIXA. El resultado real depende de la calidad de la leche, la temperatura, la acidez y el proceso de cada productor. Sigue siempre la etiqueta del producto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 Por qué EVC -->
+<section class="sec" id="por-que" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Por qué EVC</span>
+      <h2>Tu aliado de insumos, del Zulia a los llanos.</h2>
+    </div>
+    <div class="why">
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5v10H3z"/><path d="M9 19v-6h6v6"/></svg><h3>Un solo proveedor</h3><p>Cuajo, quimosina, fermentos y colorante en el mismo pedido. No tienes que buscar cada insumo por separado.</p></article>
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg><h3>Una marca con trayectoria</h3><p>BIXA, de Corporación Cubix: más de 30 años en el mercado quesero latinoamericano, de la quesería artesanal a la planta.</p></article>
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><h3>Cobertura nacional</h3><p>Vendemos y despachamos a todo el país: Zulia, los llanos, los Andes y el centro. Escríbenos tu ciudad.</p></article>
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-7 6-11Z"/><path d="M12 18v-6"/></svg><h3>Color de origen vegetal</h3><p>Colorante de onoto en versión para agua y para aceite, en lugar de colorantes artificiales.</p></article>
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/></svg><h3>Datos claros</h3><p>Concentración, dosis por 100 L y rendimiento por envase de cada producto, para que compres lo justo.</p></article>
+      <article class="rv"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><h3>Asesoría, no solo venta</h3><p>Te explicamos dosis y uso según tu tipo de queso, en lenguaje de quesera.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 09 Para quién -->
+<section class="sec who" id="para-quien">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Para quién</span>
+      <h2>Para el que transforma leche, en cualquier escala.</h2>
+    </div>
+    <div class="who-grid">
+      <article class="who-card rv">
+        <span class="tag">Quesero artesanal</span>
+        <h3>Tu cuajada no espera</h3>
+        <ul><li>Queso blanco, llanero, de mano, semiduro, mozzarella o amarillo.</li><li>Cuajo líquido o en polvo según tus litros.</li><li>Color de onoto para el queso amarillo.</li></ul>
+        <a href="#contacto" data-wa="Hola, hago queso y quiero saber qué cuajo me recomiendan">Pedir recomendación →</a>
+      </article>
+      <article class="who-card rv">
+        <span class="tag">Planta y PYME</span>
+        <h3>Lotes estables, suministro constante</h3>
+        <ul><li>Concentrados de alto rendimiento y quimosina para madurados.</li><li>Fermentos Lyobac-D para Gouda, Edam y parmesano.</li><li>Cotización por volumen con fichas técnicas.</li></ul>
+        <a href="#contacto" data-wa="Hola, quiero cotizar insumos para mi planta">Cotizar por volumen →</a>
+      </article>
+      <article class="who-card rv">
+        <span class="tag">Emprendedor</span>
+        <h3>Produce para vender</h3>
+        <ul><li>Presentaciones pequeñas, como el cuajo en polvo de 25 g.</li><li>Aprende a usar cada insumo bien desde el principio.</li><li>Un proveedor que te acompaña mientras creces.</li></ul>
+        <a href="#contacto" data-wa="Hola, estoy empezando a producir queso y quiero asesoría">Empezar con asesoría →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 10 Cómo pedir -->
+<section class="sec" id="como-pedir">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Cómo pedir</span>
+      <h2>Tres mensajes y tu pedido va en camino.</h2>
+    </div>
+    <ol class="steps">
+      <li class="rv"><h3>Escríbenos por WhatsApp</h3><p>Cuéntanos qué produces, cuántos litros trabajas y en qué ciudad estás.</p></li>
+      <li class="rv"><h3>Te recomendamos y cotizamos</h3><p>Te decimos qué producto y qué dosis te conviene, y te enviamos la ficha técnica.</p></li>
+      <li class="rv"><h3>Despachamos a tu zona</h3><p>Confirmas el pedido y te decimos cómo y cuándo llega, en cualquier parte del país.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11 Preguntas -->
+<section class="sec faq" id="preguntas">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Preguntas frecuentes</span>
+      <h2>Lo que más nos preguntan los queseros</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>¿Qué cuajo necesito?</summary><div>Depende de cuánta leche trabajas. Mientras más alto el número de concentración, más concentrado es el cuajo y menos cantidad necesitas: el de etiqueta roja (1:12.000) usa 25 a 30 ml por 100 L, el verde (1:50.000) 6 a 9 ml y el azul concentrado (1:150.000) 1,6 a 2,4 ml. Si trabajas pocos litros, el cuajo en polvo de 25 g o 100 g es práctico. Escríbenos y te recomendamos.</div></details>
+      <details><summary>¿Por qué no me cuaja la leche?</summary><div>Las causas más comunes son la temperatura de la leche (muy fría o muy caliente), diluir el cuajo en agua con cloro, poca dosis para esa cantidad de leche, cuajo vencido o mal guardado, o leche con mucha acidez o muy pasteurizada. Cuéntanos tu caso y lo revisamos contigo.</div></details>
+      <details><summary>¿Sirve para leche de cabra, oveja o búfala?</summary><div>Sí. El Cuajo BIXA es apto para leche de vaca, cabra, oveja y búfala.</div></details>
+      <details><summary>¿Cuál es la diferencia entre cuajo y quimosina?</summary><div>Los dos coagulan la leche. La Quimosina PROTECOM Q se usa sobre todo en quesos madurados: conserva las características del queso y evita sabores indeseables.</div></details>
+      <details><summary>Ya uso otro cuajo y me funciona.</summary><div>Perfecto, la idea no es cambiar por cambiar. Prueba Cuajo BIXA en una tina y compara la firmeza de la cuajada y el rendimiento. Te asesoramos con la dosis.</div></details>
+      <details><summary>¿No es más caro?</summary><div>El precio se mide por litro de leche cuajada, no por frasco. Un litro de cuajo azul concentrado rinde de 41.600 a 62.500 L de leche con la dosis recomendada; te ayudamos a calcular cuánto te sale por tina.</div></details>
+      <details><summary>¿El colorante es artificial?</summary><div>No. Es colorante vegetal de onoto (<em>Bixa orellana</em>), la misma semilla que se usa tradicionalmente en la cocina venezolana. Lo tenemos hidrosoluble (para productos a base de agua) y oleosoluble (para productos con grasa, como quesos procesados).</div></details>
+      <details><summary>¿Llegan a mi zona?</summary><div>Sí. EVC despacha a nivel nacional. Escríbenos tu ciudad y te decimos cómo llega tu pedido.</div></details>
+      <details><summary>¿Ustedes fabrican los productos?</summary><div>No, somos distribuidores. BIXA lo fabrica Corporación Cubix, C.A., y las demás marcas pertenecen a sus fabricantes. Nosotros hacemos que lleguen a tiempo a tu quesera y te acompañamos con la asesoría de uso.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 Cierre -->
+<section class="sec close" id="contacto">
+  <div class="wrap">
+    <img class="seal" src="img/logo-evc.webp?v=20261127b" width="240" height="240" alt="Logo de EVC Distribuciones" loading="lazy">
+    <h2>Tu queso no empieza en la tina. <span class="acc">Empieza en lo que le pones a tu leche.</span></h2>
+    <p class="lead">Escríbenos qué queso haces y cuántos litros, y te recomendamos el producto y la dosis. Llegamos a todo el país.</p>
+    <div class="hero-cta">
+      <a class="btn" data-wa="Hola, quiero hacer un pedido" href="#contacto"><svg><use href="#wa"/></svg>Haz tu pedido por WhatsApp</a>
+      <a class="btn btn-line" href="https://www.instagram.com/evcdistribucionesca/" target="_blank" rel="noopener">Síguenos en Instagram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 13 Pie -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio"><img src="img/logo-evc.webp?v=20261127b" width="48" height="48" alt="" loading="lazy"><span class="brand-txt"><b>EVC DISTRIBUCIONES C.A.</b><small>RIF J-410180315</small></span></a>
+        <p style="margin-top:16px;max-width:42ch">Distribuidor de Cuajo BIXA e insumos para la industria quesera: cuajo líquido y en polvo, quimosina, fermentos lácticos y colorante de onoto. Envíos a toda Venezuela.</p>
+      </div>
+      <div>
+        <h4>Catálogo</h4>
+        <ul><li><a href="#catalogo" data-tab="t-liquido">Cuajo líquido</a></li><li><a href="#catalogo" data-tab="t-polvo">Cuajo en polvo</a></li><li><a href="#catalogo" data-tab="t-quimosina">Quimosina</a></li><li><a href="#catalogo" data-tab="t-fermentos">Fermentos lácticos</a></li><li><a href="#catalogo" data-tab="t-onoto">Colorante de onoto</a></li></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul><li><a href="#contacto" data-wa="Hola, quiero información">WhatsApp +58 416-2528766</a></li><li><a href="https://www.instagram.com/evcdistribucionesca/" target="_blank" rel="noopener">Instagram @evcdistribucionesca</a></li><li>Envíos a toda Venezuela</li></ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>Las dosis publicadas son de referencia. El resultado final depende de la calidad de la leche, la temperatura, la acidez y el proceso de cada productor. Consulta la ficha técnica y la etiqueta de cada producto, y escríbenos para ajustar la dosis a tu producción. Productos de uso alimentario e industrial; mantenlos en las condiciones de almacenamiento indicadas.</p>
+      <p>BIXA es una marca de Corporación Cubix, C.A. Las demás marcas mencionadas pertenecen a sus respectivos fabricantes. © <span id="y">2026</span> EVC Distribuciones C.A.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#contacto" data-wa="Hola, quiero información sobre el Cuajo BIXA" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+(function () {
+  // WhatsApp de EVC (+58 416-2528766), formato internacional solo dígitos.
+  var WA_NUMBER = "584162528766";
+
+  function safe(fn) { try { fn(); } catch (e) { /* la página sigue funcionando sin esta mejora */ } }
+  document.documentElement.classList.add("js");
+
+  function waLink(msg) {
+    var base = WA_NUMBER ? "https://wa.me/" + WA_NUMBER : "https://wa.me/";
+    return base + "?text=" + encodeURIComponent(msg || "Hola, quiero información sobre el Cuajo BIXA");
+  }
+  safe(function () {
+    document.querySelectorAll("[data-wa]").forEach(function (a) {
+      a.href = waLink(a.getAttribute("data-wa"));
+      a.target = "_blank";
+      a.rel = "noopener";
+    });
+  });
+  safe(function () { document.getElementById("y").textContent = new Date().getFullYear(); });
+
+  // Pestañas del catálogo
+  safe(function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function select(t, focus) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) t.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.tabIndex = i === 0 ? 0 : -1;
+      t.addEventListener("click", function () { select(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    document.querySelectorAll("a[data-tab]").forEach(function (a) {
+      a.addEventListener("click", function () { var t = document.getElementById(a.getAttribute("data-tab")); if (t) select(t); });
+    });
+  });
+
+  // Calculadora con los datos del Catálogo BIXA Venezuela 2026 (dosis por 100 L y rinde por envase)
+  safe(function () {
+    var P = {
+      rojo:  { n: "Cuajo líquido etiqueta roja · 1:12.000", u: "ml", d: [25, 30], r: [3300, 4000], env: "1 L" },
+      verde: { n: "Cuajo líquido etiqueta verde · 1:50.000", u: "ml", d: [6, 9], r: [5500, 8300], env: "½ L" },
+      azul:  { n: "Cuajo líquido azul · 1:150.000", u: "ml", d: [1.6, 2.4], r: [41600, 62500], env: "1 L" },
+      p500:  { n: "Cuajo en polvo 500 g · 1:150.000", u: "g", d: [2, 3], r: [16600, 25000], env: "500 g" },
+      p100:  { n: "Cuajo en polvo 100 g · 1:100.000", u: "g", d: [3, 5], r: [2000, 3300], env: "100 g" },
+      p25:   { n: "Cuajo en polvo 25 g · 1:100.000", u: "g", d: [3, 5], r: [500, 800], env: "25 g" },
+      quimo: { n: "Quimosina PROTECOM Q · 500 g", u: "g", d: [1.2, 1.5], r: [33300, 41600], env: "500 g" }
+    };
+    var prod = document.getElementById("prod"), inp = document.getElementById("litros"), queso = document.getElementById("queso");
+    var name = document.getElementById("out-name"), dose = document.getElementById("dose"), rinde = document.getElementById("rinde"), wa = document.getElementById("calc-wa");
+    function fmt(n) {
+      var d = n < 10 ? 1 : 0;
+      return n.toLocaleString("es-VE", { minimumFractionDigits: 0, maximumFractionDigits: d });
+    }
+    function update() {
+      var p = P[prod.value] || P.azul;
+      var L = parseFloat(String(inp.value).replace(",", "."));
+      name.textContent = p.n;
+      if (!isFinite(L) || L <= 0) {
+        dose.innerHTML = "—<small>" + p.u + "</small>"; rinde.textContent = "—"; L = 0;
+      } else {
+        var lo = L * p.d[0] / 100, hi = L * p.d[1] / 100;
+        var a = lo >= 1000 && p.u === "ml" ? [lo / 1000, hi / 1000, "L"] : lo >= 1000 && p.u === "g" ? [lo / 1000, hi / 1000, "kg"] : [lo, hi, p.u];
+        dose.innerHTML = fmt(a[0]) + " – " + fmt(a[1]) + "<small>" + a[2] + "</small>";
+        var t0 = Math.floor(p.r[0] / L), t1 = Math.floor(p.r[1] / L);
+        rinde.textContent = t1 < 1
+          ? "Necesitas más de un envase de " + p.env + " para " + fmt(L) + " L"
+          : (t0 === t1 ? t0 : t0 + " a " + t1) + (t1 === 1 ? " producción" : " producciones") + " de " + fmt(L) + " L (envase de " + p.env + ")";
+      }
+      var msg = "Hola, hago " + queso.value.toLowerCase() + (L ? " con " + fmt(L) + " litros" : "") + " y estoy viendo el " + p.n + ". ¿Me ayudan con la dosis?";
+      wa.setAttribute("data-wa", msg);
+      wa.href = waLink(msg);
+    }
+    [prod, queso].forEach(function (el) { el.addEventListener("change", update); });
+    inp.addEventListener("input", update);
+    document.querySelectorAll(".chip[data-l]").forEach(function (c) {
+      c.addEventListener("click", function () { inp.value = c.getAttribute("data-l"); update(); });
+    });
+    update();
+  });
+
+  // Aparición suave al hacer scroll, con red de seguridad
+  safe(function () {
+    var els = document.querySelectorAll(".rv");
+    function showAll() { els.forEach(function (el) { el.classList.add("in"); }); }
+    if (!("IntersectionObserver" in window)) return showAll();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: 0.05, rootMargin: "0px 0px -5% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+    setTimeout(showAll, 2500);
+  });
+})();
+</script>
+</body>
+</html>
