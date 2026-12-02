@@ -1,12 +1,17 @@
 {
   // Web de EVC Distribuciones C.A. en Cloudflare Workers (Static Assets).
   // Publicar con `npx wrangler deploy` desde la raíz de este repositorio.
-  // Cuando el cliente tenga dominio, agregar "routes" con { "pattern": "su-dominio.com", "custom_domain": true }.
+  // Cloudflare crea los registros DNS y los certificados de estos dominios al publicar
+  // (elisarosales.com debe estar en la misma cuenta de Cloudflare).
   "name": "evc-distribuciones",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  "routes": [
+    { "pattern": "evcdistribuciones.elisarosales.com", "custom_domain": true },
+    { "pattern": "www.evcdistribuciones.elisarosales.com", "custom_domain": true }
+  ]
 }

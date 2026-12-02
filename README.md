@@ -27,7 +27,7 @@ Cuando el brief y el catálogo no coinciden (fabricante, dosis de 1:150.000, qui
 6. **Fotos propias**: queseras, clientes y almacén de EVC.
 7. **Combo «Cuaja + Colorea»** y la firma «Lo que le pones a tu leche se nota en tu queso»: confirmar que están aprobados.
 8. **Testimonios** de queseros con permiso (no hay sección de testimonios hasta tenerlos).
-9. **Dominio** propio y, si se quiere medir, Google Tag Manager / píxel de Meta.
+9. **Dominio**: configurado `evcdistribuciones.elisarosales.com` (y con www) en `wrangler.jsonc`; falta publicar. Si EVC compra su propio dominio, agregarlo ahí. Medición: Google Tag Manager / píxel de Meta, pendiente.
 
 ## Notas de contenido
 
